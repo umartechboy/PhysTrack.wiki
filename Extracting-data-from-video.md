@@ -1,0 +1,1 @@
+Once the video is captured and transferred to computer, open Matlab and browse to the PhysTrack root library.
