@@ -4,6 +4,8 @@
 
 ## [2. Features](https://github.com/umartechboy/PhysTrack/wiki/Features)
 
+## [3. Code documentation](https://github.com/umartechboy/PhysTrack/wiki/3.-The-codes)
+
 ## [3.] Methodology
 
 [3.1.] Capturing the video
