@@ -2,5 +2,6 @@ To access the functions inside +PhysTrack directory, one doesn't need to include
 
 ```matlab
 `vro = PhysTrack.VideoReader2`
+```
 
 Some important functions in this directory, their working and the usual usage scenarios are explained in the following sections.
