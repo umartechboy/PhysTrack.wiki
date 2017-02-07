@@ -6,6 +6,10 @@
 
 ## [3. Code documentation](https://github.com/umartechboy/PhysTrack/wiki/3.-The-codes)
 
+<a href="https://github.com/umartechboy/PhysTrack/wiki/-PhysTrack-Package">3.1 . The PhysTrack package</a>
+
+<a href="https://github.com/umartechboy/PhysTrack/wiki/GUIs-and-their-associated-scripts">3.2. GUIs and their associated scripts</a>
+
 ## [3.] Methodology
 
 [3.1.] Capturing the video
