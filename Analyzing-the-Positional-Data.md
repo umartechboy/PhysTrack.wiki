@@ -30,6 +30,10 @@ The trajectories of the objects are actually arrays of positional data. This dat
 t = PhysTrack.GenerateTimeStamps(vro);
 ```
 
+## StitchObjectToPoints(PointOrPointsToStitch, Trajectory1, Trajetory2)
+
+Object Stitching is an extremely useful technique primarily inspired from Adobe After Effects. The idea is to find out the trajectory of an object/point on the object, on which we cannot attach a physical track marker for tracking. So instead, we track the trajectories of two other points and affix the required point with the computed trajectories. You can read more on this technique in <a href="http://physlab.org/wp-content/uploads/2016/03/primer_videoTracking.pdf">This Document</a>
+
 ## deriv(xdata, ydata, order)
 
 Numerical differentiation is a very important part of the analysis. For example, we can differentiate displacement computed from the trajectories of the objects with time to obtain velocity and acceleration. 
