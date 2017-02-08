@@ -15,3 +15,5 @@ All the functions are further divided into four major groups:
 <a href="https://github.com/umartechboy/PhysTrack/wiki/Extracting-the-Positional-Data">Extracting the Positional Data</a>
 
 <a href="https://github.com/umartechboy/PhysTrack/wiki/Analyzing-the-Positional-Data">Analyzing the Positional Data</a>
+
+<a href="https://github.com/umartechboy/PhysTrack/wiki/Auxiliary-Functions-in-the-PhysTrack-Package">Auxiliary Functions</a>
