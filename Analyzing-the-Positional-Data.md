@@ -34,6 +34,34 @@ t = PhysTrack.GenerateTimeStamps(vro);
 
 Object Stitching is an extremely useful technique primarily inspired from Adobe After Effects. The idea is to find out the trajectory of an object/point on the object, on which we cannot attach a physical track marker for tracking. So instead, we track the trajectories of two other points and affix the required point with the computed trajectories. You can read more on this technique in <a href="http://physlab.org/wp-content/uploads/2016/03/primer_videoTracking.pdf">This Document</a>
 
+To stitch a graphically acquired point with an object with two track marker, we can use the following code:
+
+```matlab
+% suppose we have untransformed trajectories of two points on the same rigid body as "traj.tp1" and "traj.tp2", and the video reader 2 object as vro.
+% We can acquire a point from user using ginput().
+% display a new figure
+figure;
+% fetch the first frame of the video
+imshow(PhysTrack.read2(vro, 1));
+% acquire the point
+P1 = ginput(1);
+
+% stitch this point to the trajectory
+trajofP1 = PhysTrack.StitchObjectToPoints(P1, traj);
+```
+ 
+## GetAngDispFrom2DtrackPoints(traj1, traj2)
+
+When we have the trajectories of two points on a rigid body, we can compute its angular displacement without knowing the center. Angular displacement will actually be the angle of the vctor formed by the two points whose trajectory is known. You can read more on this technique in <a href="http://physlab.org/wp-content/uploads/2016/03/primer_videoTracking.pdf">This Document</a>
+
+```matlab
+% suppose we have untransformed trajectories of two points on the same rigid body as "traj.tp1" and "traj.tp2"
+dAng = PhysTrack.GetAngDispFrom2DtrackPoints(traj.tp1, traj.tp2);
+% actually, while working with struct, we also can simplify it even more, 
+% the following statement will give the same result as the previous one
+% dAng = PhysTrack.GetAngDispFrom2DtrackPoints(traj);
+```
+
 ## deriv(xdata, ydata, order)
 
 Numerical differentiation is a very important part of the analysis. For example, we can differentiate displacement computed from the trajectories of the objects with time to obtain velocity and acceleration. 
