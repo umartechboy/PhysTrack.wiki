@@ -12,4 +12,4 @@ vroTrimmed = PhysTrack.TrimVideo;
 The GUI contains a lot of useful tools which can be used in different scenarios. The seek bar is used to quickly walk through the whole video. The control buttons are used to precisely and carefully move to specific frames to mark the in/out frames. 
 
 Kindly note that when working with compressed videos, the video trimming tool may take a very long time to scroll through different parts of the video. This problem and a possible resolve is suggested in VideoDecoder section on the 
-<a href="https://github.com/umartechboy/PhysTrack/wiki/PhysTrack-Package">PhysTrack  Package page</a>
+<a href="https://github.com/umartechboy/PhysTrack/wiki/PhysTrack-Package#videodecodder">PhysTrack  Package page</a>
