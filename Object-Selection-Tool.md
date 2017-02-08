@@ -7,5 +7,7 @@ Following routine can be used to get a collection of objects in an RGB video
 
 ```matlab
 vro = PhysTrack.VideoReaderObject; % Crop and trim the video to desired paramters.
-obs = PhysTrack.GetObjects(vro);
+obs = PhysTrack.GetObjects(vro); 
+% and manually draw tight bounding boxes around the object
+% pressing the "manually add objects" button each time
 ```
