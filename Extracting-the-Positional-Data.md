@@ -1,0 +1,1 @@
+Once the video is ready for processing, and the objects for tracking are selected, one of the automated trackers are used to track the objects through the rest of the video.
