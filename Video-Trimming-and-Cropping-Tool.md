@@ -5,7 +5,7 @@ This tool can let the user graphically determine a starting and ending frame and
 This GUI assumes to see a specific variable in the global workspace, namely vtt_vr2o_00. For a more useful usage, the GUI shouldn't be called directly, instead, TrimVideo should be used.
 
 ```matlab
-% vro = VideoReader; % define a video reader 2 object first
+% vro = PhysTrack.VideoReader; % define a video reader 2 object first
 vroTrimmed = PhysTrack.TrimVideo;
 ```
 
