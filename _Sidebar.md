@@ -1,4 +1,4 @@
-## [Home](https://github.com/umartechboy/PhysTrack/wiki/PhysTrack-Wiki)
+## [Home](https://github.com/umartechboy/PhysTrack/wiki)
 
 ## [1. Introduction](https://github.com/umartechboy/PhysTrack/wiki/Introduction)
 
