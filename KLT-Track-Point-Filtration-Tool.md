@@ -1,0 +1,3 @@
+![KLT Track Point Filtration Tool Screenshot](http://i.imgur.com/0mLaWXw.png)
+
+This tool is presented by PhysTrack.KLT which assumes that the user will manually identify wrong or detracked track points in the trajectory of the objects. User can seek through the whole video and see which track point lost the way. Drawing a rectangle around the points using "Remove Tracked Points" button will remove all of them. This process can be undone by as many steps backwards as necessary.
