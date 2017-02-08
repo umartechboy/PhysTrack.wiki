@@ -8,7 +8,7 @@ This tool can be used to create a coordinate system. The user can define a dista
 [rwRCS1, ppm] = PhysTrack.DrawCoordinateSystem(vro);
 
 % to obtain a floating coordinate system, we first need to track objects. then we will stitch our system to those objects.
-objs = PhysTrack.GetObjects(vro); % graphically select an object to be tracked
+objs = PhysTrack.GetObjects(vro); % graphically select up to two objects to be tracked
 trajectories = PhysTrack.KLT(vro, objs);
 rwRCS2 = PhysTrack.DrawFloatingCoordinateSystemNonRotating(vro, trajectories.tp1);
 rwRCS3 = PhysTrack.DrawFloatingCoordinateSystem(vro, trajectories.tp1, trajectories.tp2);
