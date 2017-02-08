@@ -20,3 +20,10 @@ To handle these key frames, the GUI gives some useful controls. Seek bar can be 
 
 Pressing the "Insert keyframe" button inserts the currently set threshold level to the current frame of the video.
 A intensity-frequency plot of all the image. The vertical red line is the threshold. Similarly, "remove current" will remove any keyframe present on the current index. "Reset Threshold lets the user click on the histogram to visually set a threshold level.
+
+Following Code should be used to convert a video into binary:
+
+```matlab
+% vro = PhysTrack.VideoReader; % create a video reader object if absent
+% vroBinary = PhysTrack.ConvertVideoToBinary(vro);
+```
