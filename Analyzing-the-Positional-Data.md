@@ -1,0 +1,1 @@
+Once the trajectories are extracted, its now time for analyzing the positional data. PhysTrack provides several tools to perform some important operations on the data including numerical differentiation, curve fitting, stitching and video plotting.
