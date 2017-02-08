@@ -1,6 +1,6 @@
 This tool can let the user graphically determine a starting and ending frame and a region of interest.
 
-![Video Trimming Tool Screenshot](http://i.imgur.com/OWwYIK4.png)
+![Video Trimming Tool Screenshot](http://i.imgur.com/3lwX5R6.png)
 
 This GUI assumes to see a specific variable in the global workspace, namely vtt_vr2o_00. For a more useful usage, the GUI shouldn't be called directly, instead, TrimVideo should be used.
 
