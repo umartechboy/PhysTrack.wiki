@@ -9,4 +9,21 @@ vro = VideoReader2;
 % to modify an existing video reader, 
 % vro = VideoReader2(vro)
 ```
-So, the read2 function acquires a video frame after
+
+### Trimming
+
+In video tracking, we often use a high speed camera for capturing video. High speed implies that only a couple of seconds in real life will create hundreds of frames in the video file. So, just before and after the actual object motion, it becomes inevitable for the expreimenter to avoid the extra frames. We don't want to process those frames because it would impart a lot of load on the processor and more importantly, because in most cases, the data we need to analyze won't be useful if those extra frames are also included. So, in the VideoReader2, there are 3 variables called ifi, ofi and TotalNumberOfFrames. ifi is the In-Frame, at which the video actually should have started, Out-Frame is the last desirable frame and TotalNumberofFrames just gives the number of frames included in the trimmed section. So now after trimming, ifi will serve as the first frame of the whole video.
+ 
+### Cropping
+
+In video processing, to avoid processing extra pixels of a video frame, we often desire to define a region of interest. To incorporate this cropping, there is a CropRect variable in the video reader 2 which contains the cropping rectangle's coordinates and dimensions. So, now, the (1,1) pixel of a video frame is actually the top left pixel of the crop rectangle instead.
+ 
+### Pre-magnification
+
+Matlab imresize function not just increases the number of pixels in an image, it also interpolates to create new information. This process actually enhances the image quality artificially. To maintain a balance between quality and the memory requirements to handle big images, there is this variable PreMag, in video reader 2 objects which magnify the finally cropped frames.
+ 
+### BinrayThreshold
+
+To convert a grayscale to binary logical image, the practice is to define a gray level above or below which pixels are converted to white or black. Usually, the same threshoold is used for the whole video but in PhysTrack, we can assign different thresholds for different frames of the video. In this way, the system interpolates in between these KeyFrames to obtain another threshold. This is useful for processing those videos where lighting conditions don't remain the same throughout the video. 
+
+Normally, this variable is empty but if a Nx2 array is defined, PhysTrack will consider (:,1) entries to be the frame numbers and (:, 2) there respective threshold. For interpolation, PhysTrack fits the points on polynomial functions of maximum possible degrees and fits the threshold into it.
