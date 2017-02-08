@@ -4,7 +4,7 @@ For demonstration purpose, the we have packed some additional files with PhysTra
 
 <a href="https://github.com/umartechboy/PhysTrack/blob/master/analyze2DCollision.m">2D collision of bodies moving in a plane</a>[<a href="http://physlab.org/experiment/colliding-pucks-on-a-carom-board/">Detail</a>] 
 
-<a href="https://github.com/umartechboy/PhysTrack/blob/master/analyzeBrownianMotion.m">Brownian motion</a>
+<a href="https://github.com/umartechboy/PhysTrack/blob/master/analyzeBrownianMotion.m">Brownian motion</a>[<a href="http://physlab.org/experiment/tracking-brownian-motion-through-video-microscopy/">Detail</a>] 
 
 <a href="https://github.com/umartechboy/PhysTrack/blob/master/analyzeProjectileMotion.m">Projectile motion</a>[<a href="http://physlab.org/experiment/projectile-motion/">Detail</a>] 
 
