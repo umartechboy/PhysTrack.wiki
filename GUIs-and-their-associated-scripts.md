@@ -5,3 +5,5 @@ To make the user experience more interactive, PhysTrack contains a lot of GUI's 
 <a href="https://github.com/umartechboy/PhysTrack/wiki/Video-Binary-Conversion-Tool">Video Binary Conversion Tool</a>
 
 <a href="https://github.com/umartechboy/PhysTrack/wiki/Object-Selection-Tool">Object Selection Tool</a>
+
+<a href="https://github.com/umartechboy/PhysTrack/wiki/KLT-Track-Point-Filtration-Tool">KLT Track Point Filtration Tool</a>
