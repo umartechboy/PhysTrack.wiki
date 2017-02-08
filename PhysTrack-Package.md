@@ -13,3 +13,5 @@ All the functions are further divided into four major groups:
 <a href="https://github.com/umartechboy/PhysTrack/wiki/Preparing-the-Video-for-Analysis">Preparing the video for analysis</a>
 
 <a href="https://github.com/umartechboy/PhysTrack/wiki/Extracting-the-Positional-Data">Extracting the Positional Data</a>
+
+<a href="https://github.com/umartechboy/PhysTrack/wiki/Analyzing-the-Positional-Data">Analyzing the Positional Data</a>
