@@ -5,6 +5,11 @@ This tool can be used to create a coordinate system. The user can define a dista
 ```matlab
 % create a video reader object if not already present
 % vro = PhysTrack.VideoReader2;
-[rwRCS, ppm] = PhysTrack.DrawCoordinateSystem(vro);
-rwRCS = PhysTrack.DrawFloatingCoordinateSystem(vro, trajectory1, trajectory2);
-rwRCS = PhysTrack.DrawFloatingCoordinateSystemNonRotating(vro, tracjectory);
+[rwRCS1, ppm] = PhysTrack.DrawCoordinateSystem(vro);
+
+% to obtain a floating coordinate system, we first need to track objects. then we will stitch our system to those objects.
+objs = PhysTrack.GetObjects(vro); % graphically select an object to be tracked
+trajectories = PhysTrack.KLT(vro, objs);
+rwRCS2 = PhysTrack.DrawFloatingCoordinateSystemNonRotating(vro, trajectories.tp1);
+rwRCS3 = PhysTrack.DrawFloatingCoordinateSystem(vro, trajectories.tp1, trajectories.tp2);
+```
