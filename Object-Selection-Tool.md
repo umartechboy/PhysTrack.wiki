@@ -11,3 +11,11 @@ obs = PhysTrack.GetObjects(vro);
 % and manually draw tight bounding boxes around the object
 % pressing the "manually add objects" button each time
 ```
+
+Following routine can be used to get a collection of objects in a binary video
+
+```matlab
+vro = PhysTrack.VideoReaderObject; % Crop, trim threshold the video to desired paramters.
+obs = PhysTrack.GetObjects(vro); 
+% Press the "detect binary objects" button to automatically detect all the objects based on the threshold of the first frame of the binary video.
+```
