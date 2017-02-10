@@ -1,4 +1,4 @@
-![PhysTrack Logo](http://i.imgur.com/fuiAoR3.png)
+![PhysTrack Logo](http://i.imgur.com/5YFi1E8.png)
 Welcome to the PhysTrack Wiki!
 
 ## About PhysTrack
