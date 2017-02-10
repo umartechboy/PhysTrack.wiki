@@ -4,8 +4,8 @@ A video demonstration of physics experiment can be viewed on the following link:
 ## <a href="https://drive.google.com/file/d/0B8JKsZMA1LM4OGg5WnQyM2w0bGM/view?usp=sharing">Google Drive Link
 
 ## Sample Experiments
-| Experiment Title | Student manual and resources | Sample Videos|
-| ------------- |:-------------:| -----:|
+| Experiment Title | Student manual and resources | Sample Analysis Codes| Sample Videos|
+| ------------- |:-------------:| :-------------:|:-------------:|
 |	Spring pendulum	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/SpringPendulum)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/blob/master/analyze1DSHM.m)	|	[<Click Here>]	(http://physlab.org/experiment/spring-pendulum/)	|
 |	2D Collisions	|	[<Click Here>]	http://physlab.org/experiment/colliding-pucks-on-a-carom-board/	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/blob/master/analyze2DCollision.m)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/CaromPuck)	|
 |	Spring pendulum	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/SpringPendulum)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/blob/master/analyze1DSHM.m)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/CaromPuck)	|
