@@ -14,7 +14,7 @@ For demonstration purpose, we have performed some physics experiments using Phys
 
 ## Video Demonstration
 
-Once the video is captured, Matlab is used for the rest of the part. When using the sample _"analyze motion"_ scripts from the previous section, the process is similar for all the experiments. Users can also take these experiments as a base for creating new scrips and automated experiments.
+Once the video is captured, PhysTrack is used in Matlab for extracting data, performing analysis and presenting the results. When using the sample _"analyze motion"_ scripts from the previous section, the process is similar for all the experiments. Users can also take these experiments as a base for creating new scrips and automated experiments.
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=tSQxx-jpT-Q" target="_blank"><img src="http://i.imgur.com/VrLSe5p.png" 
 alt="Video Demonstration on YouTube" width="650" height="360" border="10" /></a>
