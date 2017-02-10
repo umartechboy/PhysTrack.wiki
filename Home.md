@@ -22,7 +22,7 @@ You are only a couple of steps away from using PhysTrack for your own experiment
 
 * The scripts are designed to be user interactive. They communicate with the user through GUI's and message boxes and guide through the whole process. The script will also ask to load the experiment video you downloaded in the previous steps.
 
-* Once done, peruse the sample scripts, which are well commented, and try to understand how you can modify the codes for your own experiment.
+* Once done, peruse the sample scripts, which are well commented, and try to understand how you can modify the codes for your own experiment. This wiki contains help on all the functions used in the sample scripts.
 
 * Capture your own experiment's video and start making robust video tracking experiment scripts.
 
