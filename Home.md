@@ -12,7 +12,7 @@ This wiki aims to provide a comprehensive document on the working and usage of P
 
 You are only a couple of steps away from using PhysTrack for your own experiments. 
 
-* Download and extract the latest PhysTrack source from [This Link](https://github.com/umartechboy/PhysTrack/tree/master/Source%20Code). It also contains some additional experiment scripts which serve as an example for creating your own experiments.
+* Download and extract the latest PhysTrack source from [this link](https://github.com/umartechboy/PhysTrack/tree/master/Source%20Code). It also contains some additional experiment scripts which serve as an example for creating your own experiments.
 
 * Also, choose and download a sample video from the [this link](https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos).
 
