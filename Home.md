@@ -8,6 +8,24 @@ PhysTrack is a Matlab based video tracking solution for analyzing kinematics of 
 
 This wiki aims to provide a comprehensive document on the working and usage of PhysTrack found at [this GIT](https://github.com/umartechboy/PhysTrack). Although most of the code already includes in-line comments, the overall working of major functions, scripts and GUIs has been explained in different sections of this wiki.
 
+## Getting started
+
+You are only a couple of steps away from using PhysTrack for your own experiments. 
+
+* Download and extract the latest PhysTrack source from [This Link](https://github.com/umartechboy/PhysTrack/tree/master/Source%20Code). It also contains some additional experiment scripts which serve as an example for creating your own experiments.
+
+* Also, choose and download a sample video from the [this link](https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos).
+
+* Open Matlab and change the current directory to the downloaded package. You should see the _"+PhysTrack"_ and _"GUIs"_ directory along with some _"analyze motion"_ scripts in the current address window.
+
+* Depending upon the type of experiment required, select any script from the window and run it. (Or you can type in the name of that experiment in the command window and hit _"Enter"_.
+
+* The scripts are designed to be user interactive. They communicate with the user through GUI's and message boxes and guide through the whole process. The script will also ask to load the experiment video you downloaded in the previous steps.
+
+* Once done, peruse the sample scripts, which are well commented, and try to understand how you can modify the codes for your own experiment.
+
+* Capture your own experiment's video and start making robust video tracking experiment scripts.
+
 ## About us
 The whole work is an effort of <a href="http://physlab.org/">PhysLab</a>, <a href="https://lums.edu.pk/">LUMS</a>, Pakistan. Kindly feel free to contact in case you wish to contribute in the development and improvement of this library.
 
