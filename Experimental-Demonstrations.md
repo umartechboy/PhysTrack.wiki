@@ -16,5 +16,5 @@ For demonstration purpose, we have performed some physics experiments using Phys
 
 Once the video is captured, Matlab is used for the rest of the part. When using the sample _"analyze motion"_ scripts from the previous section, the process is similar for all the experiments. Users can also take these experiments as a base for creating new scrips and automated experiments.
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=tSQxx-jpT-Q" target="_blank"><img src="http://img.youtube.com/vi/tSQxx-jpT-Q/3.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=tSQxx-jpT-Q" target="_blank"><img src="http://i.imgur.com/wO3CIFP.png" 
 alt="Video Demonstration on YouTube" width="240" height="180" border="10" /></a>
