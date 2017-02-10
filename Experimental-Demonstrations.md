@@ -6,9 +6,13 @@ A video demonstration of physics experiment can be viewed on the following link:
 ## Sample Experiments
 | Experiment Title | Student manual and resources | Sample Videos|
 | ------------- |:-------------:| -----:|
-| Spring pendulum    | <a href="https://github.com/umartechboy/PhysTrack/blob/master/analyze1DSHM.m"><Click Here></a>[<a href="http://physlab.org/experiment/spring-pendulum/">Detail</a>]  | [<Click Here>](https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/SpringPendulum) |
-| 2D collision of bodies moving in a plane     | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+|	Spring pendulum	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/SpringPendulum)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/blob/master/analyze1DSHM.m)	|	[<Click Here>]	(http://physlab.org/experiment/spring-pendulum/)	|
+|	2D Collisions	|	[<Click Here>]	http://physlab.org/experiment/colliding-pucks-on-a-carom-board/	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/blob/master/analyze2DCollision.m)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/CaromPuck)	|
+|	Spring pendulum	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/SpringPendulum)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/blob/master/analyze1DSHM.m)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/CaromPuck)	|
+|	Spring pendulum	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/SpringPendulum)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/blob/master/analyze1DSHM.m)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/CaromPuck)	|
+|	Spring pendulum	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/SpringPendulum)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/blob/master/analyze1DSHM.m)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/CaromPuck)	|
+|	Spring pendulum	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/SpringPendulum)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/blob/master/analyze1DSHM.m)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/CaromPuck)	|
+|	Spring pendulum	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/SpringPendulum)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/blob/master/analyze1DSHM.m)	|	[<Click Here>]	(https://github.com/umartechboy/PhysTrack/tree/master/SampleVideos/CaromPuck)	|
 
 <a href="https://github.com/umartechboy/PhysTrack/blob/master/analyze1DSHM.m">1 dimensional SHM of a spring pendulum</a>[<a href="http://physlab.org/experiment/spring-pendulum/">Detail</a>] 
 
