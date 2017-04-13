@@ -6,7 +6,7 @@ PhysTrack is a Matlab based video tracking solution for analyzing kinematics of 
 
 ## Purpose of this wiki
 
-This wiki aims to provide a comprehensive document on the working and usage of PhysTrack found at [this GIT](https://github.com/umartechboy/PhysTrack). Although most of the code already includes in-line comments, the overall working of major functions, scripts and GUIs has been explained in different sections of this wiki.
+This wiki aims to provide a comprehensive document on the working and usage of PhysTrack found at [this GIT](https://github.com/umartechboy/PhysTrack). Although most of the code already includes in-line comments, the overall working of major functions, scripts and GUIs has been explained in different sections of this wiki. A PDF version of this wiki can be downloaded from [This Link](https://github.com/umartechboy/PhysTrack/blob/master/PhysTrack%20--%20Experimenter's%20Reference%20Manual%202017-1.pdf).
 
 ## Getting started
 
